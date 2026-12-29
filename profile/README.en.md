@@ -20,7 +20,7 @@
 
 <p>
   <a href="https://apps.apple.com/us/app/id6844542925"><img src="https://raw.githubusercontent.com/YUJI-EV/.github/main/assets/ios.svg" alt="iOS 18+"></a>
-  <a href="http://120.77.24.160:18000/download"><img src="https://raw.githubusercontent.com/YUJI-EV/.github/main/assets/android.svg" alt="Android 10+"></a>
+  <a href="http://120.77.24.160:18000/download#android"><img src="https://raw.githubusercontent.com/YUJI-EV/.github/main/assets/android.svg" alt="Android 10+"></a>
   <a href="http://120.77.24.160:18000/deploy"><img src="https://raw.githubusercontent.com/YUJI-EV/.github/main/assets/web.svg" alt="Web dashboard"></a>
 </p>
 
@@ -38,13 +38,13 @@
 Choose **Local demo** after installation to explore the app without signing in or linking a car.
 
 - **iOS 18+** · [App Store](https://apps.apple.com/us/app/id6844542925) in select regions outside mainland China · [TestFlight beta](https://testflight.apple.com/join/ywDWHKna) subject to availability
-- **Android 10+** · [Download from the YUJI website](http://120.77.24.160:18000/download)
+- **Android 10+** · [Download from the YUJI website](http://120.77.24.160:18000/download#android)
 - **Web dashboard** · Open your self-hosted server’s address in a browser.
 
 ### Connect your car
 
 - **Self-hosting is free.** Bring your own NAS or Linux host and network. Follow the [setup guide](http://120.77.24.160:18000/deploy) or the [deployment docs on GitHub](https://github.com/edisonluc/YUJI).
-- **Cloud hosting is free for a limited time.** You need an activation code. Your workspace shows its expiration date. [Request access](http://120.77.24.160:18000/support) · [Activation guide](http://120.77.24.160:18000/docs)
+- **Cloud hosting is free for a limited time.** You need an activation code. Your workspace shows its expiration date. [Request access](http://120.77.24.160:18000/support#trial) · [Activation guide](http://120.77.24.160:18000/docs#cloud)
 
 Verify the service address, follow the [owner authorization guide](http://120.77.24.160:18000/account-guide), select your car and pair your phone.
 

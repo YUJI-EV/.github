@@ -21,7 +21,7 @@
 
 <p>
   <a href="https://apps.apple.com/us/app/id6844542925"><img src="https://raw.githubusercontent.com/YUJI-EV/.github/main/assets/ios.svg" alt="iOS 18+"></a>
-  <a href="http://120.77.24.160:18000/download"><img src="https://raw.githubusercontent.com/YUJI-EV/.github/main/assets/android.svg" alt="Android 10+"></a>
+  <a href="http://120.77.24.160:18000/download#android"><img src="https://raw.githubusercontent.com/YUJI-EV/.github/main/assets/android.svg" alt="Android 10+"></a>
   <a href="http://120.77.24.160:18000/deploy"><img src="https://raw.githubusercontent.com/YUJI-EV/.github/main/assets/web.svg" alt="车主网页版"></a>
 </p>
 
@@ -39,13 +39,13 @@
 想先试试？安装后选择**本地演示**，无需登录或绑定车辆。
 
 - **iOS 18+**　[App Store](https://apps.apple.com/us/app/id6844542925)（中国大陆以外部分地区） · [TestFlight 测试版](https://testflight.apple.com/join/ywDWHKna)（以邀请页为准）
-- **Android 10+**　[前往官网下载](http://120.77.24.160:18000/download)
+- **Android 10+**　[前往官网下载](http://120.77.24.160:18000/download#android)
 - **车主网页版**　随自托管服务提供，用浏览器打开自己的服务地址即可。
 
 ### 连接自己的车
 
 - **自托管完全免费**，需自备 NAS 或 Linux 主机和网络。按[部署指南](http://120.77.24.160:18000/deploy)搭建服务，也可查阅 [GitHub 部署文档](https://github.com/edisonluc/YUJI)。
-- **云托管限时免费**，凭激活码开通，使用期限以实际空间有效期为准。[申请体验](http://120.77.24.160:18000/support) · [查看开通步骤](http://120.77.24.160:18000/docs)
+- **云托管限时免费**，凭激活码开通，使用期限以实际空间有效期为准。[申请体验](http://120.77.24.160:18000/support#trial) · [查看开通步骤](http://120.77.24.160:18000/docs#cloud)
 
 确认服务地址后，按[车主授权指南](http://120.77.24.160:18000/account-guide)授权并选择车辆，再按提示配对手机。
 
