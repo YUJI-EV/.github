@@ -16,7 +16,9 @@
   <a href="https://github.com/YUJI-EV/.github/blob/main/profile/README.md">中文</a>
 </p>
 
-<p>Self-hosting on your own NAS is <b>completely free</b>. Cloud hosting is <b>free for a limited time</b>.</p>
+<p>Self-hosting on your NAS is <b>completely free for personal, non-commercial use</b>. Cloud hosting is <b>free for a limited time</b>.</p>
+
+<p><a href="https://github.com/YUJI-EV/YUJI/blob/main/docs/trial.md#yuji-owner-trial"><b>Join the first YUJI owner trial</b></a> · Already self-hosting? You’re welcome too. For cloud hosting, you can register your interest for now.</p>
 
 <p>
   <a href="https://apps.apple.com/us/app/id6844542925">iOS App Store</a> &nbsp;·&nbsp;
@@ -34,7 +36,7 @@
 </p>
 
 <p align="center">
-  <a href="http://120.77.24.160:18000/support#trial">Try cloud hosting</a> &nbsp;·&nbsp;
+  <a href="http://120.77.24.160:18000/support#trial">Cloud hosting details</a> &nbsp;·&nbsp;
   <a href="http://120.77.24.160:18000/support">Contact and support</a> &nbsp;·&nbsp;
   <a href="http://120.77.24.160:18000/privacy">Privacy</a>
 </p>

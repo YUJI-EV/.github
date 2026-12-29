@@ -16,7 +16,9 @@
   <a href="https://github.com/YUJI-EV/.github/blob/main/profile/README.en.md">English</a>
 </p>
 
-<p>在自己的 NAS 上部署，<b>自托管完全免费</b>。云托管限时免费。</p>
+<p>用自己的 NAS，个人非商用<b>自托管完全免费</b>。云托管限时免费。</p>
+
+<p><a href="https://github.com/YUJI-EV/YUJI/blob/main/docs/trial.md"><b>小米汽车车主 · 报名首批体验</b></a>　已自托管的车主也欢迎。云体验暂只登记意向。</p>
 
 <p>
   <a href="https://apps.apple.com/us/app/id6844542925">iOS 下载</a> &nbsp;·&nbsp;
@@ -34,7 +36,7 @@
 </p>
 
 <p align="center">
-  <a href="http://120.77.24.160:18000/support#trial">申请云托管体验</a> &nbsp;·&nbsp;
+  <a href="http://120.77.24.160:18000/support#trial">云托管说明</a> &nbsp;·&nbsp;
   <a href="http://120.77.24.160:18000/support">联系与支持</a> &nbsp;·&nbsp;
   <a href="http://120.77.24.160:18000/privacy">隐私政策</a>
 </p>
